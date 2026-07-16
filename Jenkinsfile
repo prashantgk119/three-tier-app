@@ -36,7 +36,7 @@ pipeline {
 
                 sh '''
 
-                ssh ubuntu@ 172.31.41.140'
+               ssh ubuntu@172.31.41.140 << EOF'
 
                 cd ~/three-tier-app/backend
 
