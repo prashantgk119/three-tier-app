@@ -36,7 +36,7 @@ pipeline {
 
                 sh '''
 
-                ssh ubuntu@BACKEND_PRIVATE_IP '
+                ssh ubuntu@ 172.31.41.140'
 
                 cd ~/three-tier-app/backend
 
